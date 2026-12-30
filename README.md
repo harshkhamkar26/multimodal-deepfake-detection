@@ -144,3 +144,7 @@ The paper will report the evidence actually obtained and will not claim universa
 **M1 — Dataset Verification & Preprocessing Pilot**
 
 Next implementation step: build the restart-safe LAV-DF manifest/index and chunked preprocessing pipeline before training the first baseline.
+
+---
+
+*Part of Harsh Khamkar's **Applied AI & Agentic Systems** track — browse [more projects in this topic](https://github.com/harshkhamkar26?tab=repositories&q=topic%3Aapplied-ai) or return to the [GitHub Profile](https://github.com/harshkhamkar26).*
