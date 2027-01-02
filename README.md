@@ -32,6 +32,18 @@ See:
 - docs/research/RESEARCH_PLAN.md
 - docs/research/RISK_AND_VALIDITY_PROTOCOL.md
 
+## Research Foundation Documentation
+
+Initial M0 research foundation documents live under [`docs/research/`](docs/research/README.md):
+
+- [`Literature Review`](docs/research/literature-review.md)
+- [`Research Gap`](docs/research/research-gap.md)
+- [`Proposed Novelty`](docs/research/proposed-novelty.md)
+- [`Research Questions`](docs/research/research-questions.md)
+- [`Dataset Strategy`](docs/research/dataset-strategy.md)
+- [`Experimental Protocol`](docs/research/experimental-protocol.md)
+- [`Research Roadmap`](docs/research/research-roadmap.md)
+
 ## Research Questions
 
 1. How much does audio contribute beyond a visual baseline?
